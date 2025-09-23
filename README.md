@@ -11,6 +11,13 @@ This project is an Express.js proxy API designed to run on Vercel's serverless i
 - **Request Logging:** Provides lightweight logging for monitoring and debugging in a serverless environment.
 - **Error Handling:** Gracefully handles upstream errors and network issues, forwarding appropriate status codes.
 - **Input Validation:** Includes validation for common parameters like `index` and `search`.
+- **API Documentation:** Interactive API documentation available at `/api-docs`.
+
+## API Documentation
+
+This project includes interactive API documentation (Swagger UI) which is available at the `/api-docs` endpoint. When running locally, you can access it at `http://localhost:3000/api-docs`.
+
+This documentation page allows you to explore and test all the available API endpoints directly from your browser.
 
 ## Getting Started
 
