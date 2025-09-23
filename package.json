@@ -1,0 +1,24 @@
+{
+  "name": "mangal-proxy",
+  "version": "1.0.0",
+  "description": "Express.js proxy for Mangalmay Digital APIs deployed on Vercel",
+  "main": "api/index.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "node api/index.js",
+    "lint": "echo 'No lint step defined'",
+    "test": "npm run lint"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "axios": "^1.6.8",
+    "cors": "^2.8.5",
+    "express": "^4.18.3",
+    "serverless-http": "^3.1.1"
+  },
+  "devDependencies": {
+    "supertest": "^6.3.4"
+  }
+}
